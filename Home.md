@@ -66,7 +66,7 @@ ACM Transactions on Asian Language Information Processing
 由于神经网络较为灵活,这类方法的最大优势在于可以表示复杂的上下文。更主要的原因是NNLM不再去老老实实地统计词频，而是通过模型拟合的方式逼近真实分布。在前面基于矩阵的分布表示方法中,最常用的上下文是词。如果使用包含词序信息的 n-gram 作为上下文,当 n 增加时,n-gram 的总数会呈指数级增长,此时会遇到维数灾难问题。而神经网络在表示 n-gram 时,可以通过一些组合方式对 n 个词进行组合,参数个数仅以**线性速度**增长。有了这一优势,神经网络模型可以对更复杂的上下文进行建模,在词向量中包含更丰富的语义信息。  
 FYI:基于NN的所有训练方法都是在训练语言模型(LM)的同时，顺便得到词向量的。
 
-###0 经典之作
+###3.3.1 经典之作
 
 <center>**1.A Neural Probabilistic Language Model**</center>
 **作者**
@@ -200,7 +200,7 @@ Mikolov 等人提出的循环神经网络语言模型(Recurrent Neural Network b
 \\(s(t)=sigmoid(Uw(t)+Ws(t−1))\\)
 
 ___
-###1 word2vec
+###3.3.2 word2vec
 Word2Vec从提出至今，已经成为了深度学习在自然语言处理中的基础部件，大大小小、形形色色的DL模型在表示词、短语、句子、段落等文本要素时都需要用word2vec来做word-level的embedding。Word2Vec的作者Tomas Mikolov是一位产出多篇高质量paper的学者，从RNNLM、Word2Vec再到最近流行的FastText都与他息息相关。三篇代表作，分别是：  
 
 1、Efficient Estimation of Word Representation in Vector Space, 2013
