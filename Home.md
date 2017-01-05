@@ -278,7 +278,7 @@ ___
 
 最后一种就是没有词序的段落向量表示方法：
 
-![MacDown Screenshot](http://www.10tiao.com/img.do?url=http%3A//mmbiz.qpic.cn/mmbiz_jpg/VBcD02jFhgm7swUOVrHxiar8MD7Rq4PpxTbbjibNTtzzz7CibV1MHML99DNWOs8VUwLiaE6KbNwvibdkia8PDcJhtD3w/0%3F)
+![](http://www.10tiao.com/img.do?url=http%3A//mmbiz.qpic.cn/mmbiz_jpg/VBcD02jFhgm7swUOVrHxiar8MD7Rq4PpxTbbjibNTtzzz7CibV1MHML99DNWOs8VUwLiaE6KbNwvibdkia8PDcJhtD3w/0%3F)
 
 从图中就可以感觉到这个方法明显和skip-gram非常相似，这里只是把重点放在了段落的表示中，通过段落的表示，来预测相应的context 词的表示。最后我们依然可以得到段落矩阵D，这样就可以对段落进行向量化表示了。但是输入起码是句子级别的表示，而输出则是词的向量表示，因此个人比较怀疑这种方法的合理性。
 
